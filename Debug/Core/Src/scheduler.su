@@ -1,0 +1,10 @@
+scheduler.c:30:17:SCH_EnterCritical	16	static,ignoring_inline_asm
+scheduler.c:37:13:SCH_ExitCritical	16	static,ignoring_inline_asm
+scheduler.c:47:13:SCH_InsertSorted	24	static
+scheduler.c:82:16:SCH_RemoveFromQueue	24	static
+scheduler.c:117:6:SCH_Init	16	static
+scheduler.c:141:6:SCH_Update	4	static
+scheduler.c:152:10:SCH_Add_Task	40	static
+scheduler.c:197:9:SCH_Delete_Task	24	static
+scheduler.c:237:6:SCH_Dispatch_Tasks	40	static
+scheduler.c:300:10:get_time	16	static
